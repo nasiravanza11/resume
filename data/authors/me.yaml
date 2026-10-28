@@ -2,132 +2,163 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: 吳健雄
-  given: Shiung Wu
-  family: Chien
-  pronunciation: Chien Shiung Wu
-  pronouns: she/her
-status:
-  icon: "☕️"
-role: Director of Cloud Infrastructure
+  display: Nasir Jamil
+  given: Nasir
+  family: Jamil
+role: Senior Game Developer
 bio: >
-  I am currently Director of Cloud Infrastructure at GenCoin where I am leading
-  teams on edge computing, deep sea data center architecture, and hivemind
-  optimization.
+  Senior Game Developer and Unity specialist with 3+ years of experience building 2D/3D games in Unity/C#
+  for WebGL, Android, iOS, and VR. Leads end-to-end production including gameplay systems, UI/UX, animation,
+  multiplayer features, AR/VR, casino-style, hypercasual, and board games. Integrates .NET backend services,
+  SQL databases, REST APIs, Git-based version control, deployment, and production maintenance for live game products.
 affiliations:
-  - name: GenCoin
-    url: https://www.example.com/
+  - name: NextGen Solution
+    url: ""
 links:
   - icon: at-symbol
-    url: mailto:your-email@example.com
-    label: E-mail Me
-  - icon: brands/x
-    url: https://x.com/GoOwnable
-  - icon: brands/github
-    url: https://github.com/gcushen
+    url: mailto:rao84599@gmail.com
+    label: Email
+  - icon: phone
+    url: tel:+923053110031
+    label: Phone
   - icon: brands/linkedin
-    url: https://www.linkedin.com/
-  - icon: brands/instagram
-    url: https://www.instagram.com/
+    url: https://www.linkedin.com/in/nasir-jamil-b62a19102/
+    label: LinkedIn
+  - icon: map-pin
+    url: ""
+    label: Karachi, Pakistan
 education:
-  - degree: PhD Artificial Intelligence
-    institution: Stanford University
-    start: 2016-01-01
-    end: 2020-12-31
+  - degree: Bachelor of Science, Computer Engineering
+    institution: Sir Syed University of Engineering and Technology, Karachi
+    start: 2017-01-01
+    end: 2021-12-31
     summary: |
-      Thesis on _Why LLMs are awesome_. Supervised by [Prof Joe Smith](https://example.com). Presented papers at 5 IEEE conferences with the contributions being published in 2 Springer journals.
-    button:
-      text: "Read Thesis"
-      url: "https://example.com"
-  - degree: MEng Artificial Intelligence
-    institution: Massachusetts Institute of Technology
-    start: 2016-01-01
-    end: 2020-12-31
-    summary: |
-      GPA: 3.8/4.0
-
-      Courses included:
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - degree: BSc Artificial Intelligence
-    institution: Massachusetts Institute of Technology
-    start: 2016-01-01
-    end: 2020-12-31
-    summary: |
-      GPA: 3.4/4.0
-
-      Courses included:
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
+      Graduated 2021.
 experience:
-  - role: Director of Cloud Infrastructure
-    org: GenCoin
+  - role: Senior Game Developer
+    org: NextGen Solution
+    location: Karachi, Pakistan
+    start: 2025-05-01
+    summary: |
+      - Lead Unity/C# development and ongoing management of casino-style, hypercasual, and board game projects.
+      - Develop gameplay systems, game logic, UI features, and backend-connected functionality.
+      - Structure and manage database and backend setup for production game data and connected features.
+      - Establish and manage Git and version control workflows for the technical development pipeline.
+      - Handle deployment setup and production deployment processes for Unity game builds.
+      - Define and maintain project structure and technical workflow for Unity development and production maintenance.
+  - role: Game Developer
+    org: Avanza Innovations
+    location: Karachi, Pakistan
+    start: 2023-12-01
+    end: 2025-04-30
+    summary: |
+      - Maintained a production Unity company product deployed across WebGL and VR for live player use.
+      - Engineered gameplay systems, UI flows, and interactive Unity/C# features for core product functionality.
+      - Debugged and optimized Unity systems for stability and release readiness on WebGL and VR builds.
+      - Prototyped gameplay concepts in Roblox Studio before implementing validated features in Unity.
+  - role: Game Developer
+    org: Mean3
+    location: Karachi, Pakistan
+    start: 2022-09-01
+    end: 2023-12-31
+    summary: |
+      - Developed casino-style Unity games with gameplay logic and UI for WebGL, Android, and iOS.
+      - Implemented platform-specific Unity/C# optimizations for mobile and WebGL performance.
+      - Integrated Unity gameplay with .NET backend services, SQL databases, and REST APIs for live casino operations.
+      - Configured SQL queries and API controls for backend-connected game data workflows.
+  - role: Game Developer
+    org: DigiChowk
+    location: Karachi, Pakistan
+    start: 2022-01-01
+    end: 2022-08-31
+    summary: |
+      - Built multiplayer online expo gameplay in Unity/C# for WebGL, Android, and iOS live events.
+      - Developed player tasks, progression systems, and event-based gameplay for expo interactions.
+      - Integrated database-connected Unity features for live user activity tracking and dynamic content updates.
+  - role: Game Developer
+    org: HBH IT Solution
+    location: Karachi, Pakistan
+    start: 2021-03-01
+    end: 2021-12-31
+    summary: |
+      - Delivered Unity/C# projects spanning FPS shooting, car racing, and GPS-based location gameplay for mobile.
+      - Built gameplay systems, level interactions, and mobile-ready features for Android and iOS.
+      - Implemented FPS mechanics, vehicle controls, and map-based GPS gameplay using Unity/C#.
+  - role: Game Developer
+    org: Bestfit Solution
+    location: Karachi, Pakistan
     start: 2021-01-01
+    end: 2021-03-31
     summary: |
-      Responsibilities include:
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - role: Backend Software Engineer
-    org: X
-    start: 2016-01-01
-    end: 2020-12-31
+      - Contributed to game design, 2D/3D asset creation, character design, and Unity animation pipelines.
+      - Supported AR/VR development and interactive Unity visual content for immersive experiences.
+  - role: Lab Instructor
+    org: Sir Syed University
+    location: Karachi, Pakistan
+    start: 2020-07-01
+    end: 2021-05-31
     summary: |
-      Responsibilities include:
-      - Migrated infrastructure to a new data center
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
+      - Supported computer engineering students with software development, debugging, and practical lab assignments.
+  - role: Game Developer
+    org: Startup Pakistan
+    location: Karachi, Pakistan
+    start: 2018-01-01
+    end: 2019-03-31
+    summary: |
+      - Developed custom ERP software features and maintained WordPress and Shopify websites for client delivery.
 skills:
-  - name: Technical Skills
+  - name: Game Development
     items:
-      - label: Python
-        level: 4
-      - label: RStudio
+      - label: Unity 2D / 3D
         level: 5
-      - label: PyTorch
-        level: 2
-  - name: Hobbies
-    color: "#eeac02"
-    color_border: "#f0bf23"
+      - label: C# & Gameplay Programming
+        level: 5
+      - label: UI/UX & Animation
+        level: 4
+      - label: Casino & Hypercasual Games
+        level: 4
+      - label: Board Game Development
+        level: 4
+  - name: Programming & Platforms
     items:
-      - label: Hiking
+      - label: Object-Oriented Programming
+        level: 4
+      - label: Debugging & Performance
+        level: 4
+      - label: WebGL / Android / iOS / VR
+        level: 5
+      - label: Java & SQL
         level: 3
-      - label: Cats
-        level: 5
-      - label: Photography
+  - name: Backend, Multiplayer & Tools
+    items:
+      - label: .NET & REST APIs
         level: 4
-languages:
-  - name: English
-    level: 5
-  - name: Chinese
-    level: 4
-  - name: Portuguese
-    level: 1
+      - label: Multiplayer & Live Data
+        level: 4
+      - label: Git & Deployment
+        level: 4
+      - label: AR/VR & Roblox Studio
+        level: 3
+      - label: Unity Editor & Visual Studio
+        level: 5
 awards:
-  - title: Neural Networks and Deep Learning
-    url: https://www.coursera.org/learn/neural-networks-deep-learning
-    date: "2023-11-25"
-    awarder: Coursera
-    icon: brands/coursera
+  - title: Unity Game Development
+    date: "2021-01-01"
+    awarder: Sir Syed University of Engineering and Technology
     summary: |
-      I studied the foundational concept of neural networks and deep learning. By the end, I was familiar with the significant technological trends driving the rise of deep learning; build, train, and apply fully connected deep neural networks; implement efficient (vectorized) neural networks; identify key parameters in a neural network’s architecture; and apply deep learning to your own applications.
-  - title: Blockchain Fundamentals
-    url: https://www.edx.org/professional-certificate/uc-berkeleyx-blockchain-fundamentals
-    date: "2023-07-01"
-    awarder: edX
-    icon: brands/edx
+      Certification in Unity game development.
+  - title: Graphic Designing
+    date: "2020-01-01"
+    awarder: DigiSkills
     summary: |
-      Learned:
-      - Synthesize your own blockchain solutions
-      - Gain an in-depth understanding of the specific mechanics of Bitcoin
-      - Understand Bitcoin’s real-life applications and learn how to attack and destroy Bitcoin, Ethereum, smart contracts and Dapps, and alternatives to Bitcoin’s Proof-of-Work consensus algorithm
-  - title: "Object-Oriented Programming in R"
-    url: https://www.datacamp.com/courses/object-oriented-programming-with-s3-and-r6-in-r
-    certificate_url: https://www.datacamp.com
-    date: "2023-01-21"
-    awarder: datacamp
-    icon: brands/datacamp
+      Professional graphic design certification.
+  - title: Freelancing
+    date: "2020-01-01"
+    awarder: DigiSkills
     summary: |
-      Object-oriented programming (OOP) lets you specify relationships between functions and the objects that they can act on, helping you manage complexity in your code. This is an intermediate level course, providing an introduction to OOP, using the S3 and R6 systems. S3 is a great day-to-day R programming tool that simplifies some of the functions that you write. R6 is especially useful for industry-specific analyses, working with web APIs, and building GUIs.
+      Freelancing and client delivery fundamentals.
+  - title: Social Media Marketing
+    date: "2020-01-01"
+    awarder: DigiSkills
+    summary: |
+      Social media marketing certification.
